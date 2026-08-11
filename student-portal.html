@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071a2e">
+  <title>Student Portal | Westview ONE V4</title>
+  <link rel="stylesheet" href="v4.css">
+</head>
+<body data-page="student-portal.html">
+  <aside class="sidebar" id="side">
+    <a class="brand" href="student-portal.html">
+      <div class="brandmark">W</div>
+      <div><b>WESTVIEW ONE</b><small>Student Portal</small></div>
+    </a>
+    <div class="school"><b>Westview Secondary School</b><span>2026/27 · Student access</span></div>
+    <nav class="nav">
+      <div class="navhead">MY PORTAL</div>
+      <a class="active" href="#exams"><span class="ico">🎓</span>My Exams</a>
+      <a href="#timetable"><span class="ico">📅</span>My Timetable</a>
+      <a href="#behaviour"><span class="ico">⚠</span>Behaviour Points</a>
+      <a href="#house"><span class="ico">🏠</span>House Points</a>
+    </nav>
+    <div class="sidefoot">
+      <div class="user">
+        <div class="avatar" id="wvUserAvatar">W</div>
+        <div><b id="wvUserName">Westview Student</b><small id="wvUserRole">STUDENT</small></div>
+      </div>
+    </div>
+  </aside>
+
+  <header class="top">
+    <button class="topbtn mobile" id="menu">☰</button>
+    <div class="student-top-title"><b>Student Portal</b><span>Only your information is shown</span></div>
+    <div class="top-right">
+      <button class="topbtn" id="wvSignOut">Sign out</button>
+      <div class="avatar" id="wvTopAvatar">W</div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="content">
+      <div class="crumb">Westview ONE / Student Portal</div>
+      <div class="pagehead student-pagehead">
+        <div>
+          <h1>My Student Portal</h1>
+          <p>Your exams, timetable, behaviour points and House points in one place.</p>
+        </div>
+      </div>
+      <div id="studentPortalRoot"><div class="loader">Loading your portal…</div></div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="v31-config.js"></script>
+  <script src="v4-core.js"></script>
+  <script src="v4-pages.js"></script>
+</body>
+</html>

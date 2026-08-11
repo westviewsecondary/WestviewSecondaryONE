@@ -1,0 +1,6 @@
+HTML pages: 83
+Total files: 91
+Broken internal links: 0
+Unwired buttons: 0
+Button IDs without handler reference: 0
+JavaScript syntax: PASS

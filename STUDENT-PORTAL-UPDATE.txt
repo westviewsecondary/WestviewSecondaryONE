@@ -1,0 +1,9 @@
+WESTVIEW ONE V4 - STUDENT PORTAL UPDATE
+
+Changed only the student experience:
+- Student Portal now shows only: My Exams, My Timetable, Behaviour Points, House Points.
+- Assignments, Markbook and Exam Results were removed from the student portal.
+- Student role accounts are redirected back to student-portal.html if they try to open another MIS page directly.
+- Staff/Admin pages and workflows are otherwise unchanged.
+
+Run the separate STUDENT-PORTAL-PERMISSIONS.sql once in the same Supabase MIS project to allow students to read only their own linked timetable items and to ensure the House totals table can be read by the portal.
